@@ -22,7 +22,7 @@ Desenvolvedora em formação pela **PUC Minas**, unindo conhecimentos em tecnolo
 - 🎨 Criando interfaces e protótipos no **Figma**
 - ☁️ Explorando ecossistema de nuvem com **Azure**
 - 💻 Desenvolvendo sistemas e soluções web/back-end
-- 📱  Desenvolvendo interfaces e apps mobile com **React** e **Expo** ([React Native]
+-  📱  Desenvolvendo interfaces e apps mobile com **React** e **Expo** ([React Native]
 ---
 
 ### 🌐 Conecta-te comigo
