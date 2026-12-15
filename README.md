@@ -57,6 +57,8 @@ Desenvolvedora em formação pela **PUC Minas**, unindo conhecimentos em tecnolo
   <img alt="CustomTkinter" title="CustomTkinter" height="32px" src="https://raw.githubusercontent.com/TomSchimansky/CustomTkinter/master/examples/test_images/CustomTkinter_logo_single.png" />
 </p>
 
+---
+
 ### ⭐ Linguagens Mais Utilizadas
 
 <a href="https://github.com/tatielledias-hash" target="_blank" rel="noopener noreferrer">
