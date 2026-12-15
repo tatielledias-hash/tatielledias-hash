@@ -73,7 +73,7 @@ Desenvolvedora em formação pela **PUC Minas**, unindo conhecimentos em tecnolo
 
 ## ⭐ Linguagens Mais Utilizadas
 
-<p align="center">
+<p align="left">
   <a href="https://github.com/tatielledias-hash" target="_blank" rel="noopener noreferrer">
     <img height="180em" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tatielledias-hash&layout=compact&langs_count=6&theme=radical" />
   </a>
