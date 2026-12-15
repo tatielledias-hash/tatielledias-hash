@@ -66,7 +66,6 @@ Desenvolvedora em formação pela **PUC Minas**, unindo conhecimentos em tecnolo
 </a>
 </p>
 
-<br />
 
 ---
 
