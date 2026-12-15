@@ -13,7 +13,8 @@ Desenvolvedora em formação pela **PUC Minas**, unindo conhecimentos em tecnolo
 
 ### 🎓 Formação
 - **Análise e Desenvolvimento de Sistemas / Tecnologia** — PUC Minas
-- **Técnico em Processos Administrativos** — SENAI
+- **Processos Administrativos** — SENAI
+- **Desenvolvimento de Jogos / Programação Web** — Smart Informatica
 
 ---
 
