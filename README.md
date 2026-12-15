@@ -70,4 +70,22 @@ Desenvolvedora em formação pela **PUC Minas**, unindo conhecimentos em tecnolo
   <img align="left" alt="CustomTkinter" title="CustomTkinter" width="32px" style="padding-right: 10px;" src="https://raw.githubusercontent.com/TomSchimansky/CustomTkinter/master/examples/test_images/CustomTkinter_logo_single.png" />
 </p>
 
+<a>
+## ⭐ GitHub Stats
+<a href="https://github.com/eduardavieira-dev" target="_blank" rel="noopener noreferrer">
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=eduardavieira-dev&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=eduardavieira-dev&layout=compact&langs_count=6&theme=radical"/>
+</a>
+
+## Tecnologias e linguagens 💻
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,c,cpp,java,docker)](https://skillicons.dev)
+
+### 🚀 Frameworks e bibliotecas
+[![My Skills](https://skillicons.dev/icons?i=next,react,flutter,nodejs,vite,spring,mysql,postgres)](https://skillicons.dev)
+
+### 🛠️ Ferramentas de desenvolvimento
+[![My Skills](https://skillicons.dev/icons?i=git,github,figma,vscode,postman)](https://skillicons.dev)
+
+
 <br/><br/>
