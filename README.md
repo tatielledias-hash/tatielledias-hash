@@ -71,11 +71,10 @@ Desenvolvedora em formação pela **PUC Minas**, unindo conhecimentos em tecnolo
 </p>
 
 
-## ⭐ GitHub Stats
+## ⭐ Linguagens Mais Utilizadas
 
 <p align="center">
   <a href="https://github.com/tatielledias-hash" target="_blank" rel="noopener noreferrer">
-    <img height="180em" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=tatielledias-hash&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
     <img height="180em" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tatielledias-hash&layout=compact&langs_count=6&theme=radical" />
   </a>
 </p>
