@@ -68,6 +68,8 @@ Desenvolvedora em formação pela **PUC Minas**, unindo conhecimentos em tecnolo
 
 <br />
 
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tatielledias-hash/tatielledias-hash/output/pacman-contribution-graph-dark.svg" />
