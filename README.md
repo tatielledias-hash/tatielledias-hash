@@ -67,6 +67,7 @@ Desenvolvedora em formação pela **PUC Minas**, unindo conhecimentos em tecnolo
 </p>
 
 <br />
+
 ---
 
 <p align="center">
@@ -76,3 +77,5 @@ Desenvolvedora em formação pela **PUC Minas**, unindo conhecimentos em tecnolo
     <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/tatielledias-hash/tatielledias-hash/output/pacman-contribution-graph.svg" />
   </picture>
 </p>
+
+<br />
