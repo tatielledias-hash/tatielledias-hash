@@ -30,8 +30,6 @@ Desenvolvedora em formação pela **PUC Minas**, unindo conhecimentos em tecnolo
 ### 🌐 Conecta-te comigo
 - 💼 **LinkedIn:** [Tatielle Fernandes](https://www.linkedin.com/in/tatielle-fernandes-/)
 
-<br/>
-
 ---
 
 ### 🤖 Linguagens e Tecnologias
